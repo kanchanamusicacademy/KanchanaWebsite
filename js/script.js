@@ -263,7 +263,7 @@ jQuery(function ($) {
                 setTimeout(function(){
                     //alert("Upcoming events");
                     document.getElementById('upcoming-events-banner').style.display = 'none';
-                },10000);
+                },20000);
            }
         });
     }());
